@@ -1,0 +1,1 @@
+Meetcation (n.): a holiday you spend in video meetings about the holiday you are not taking.
